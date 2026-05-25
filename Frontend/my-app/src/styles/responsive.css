@@ -1,0 +1,726 @@
+/* src/styles/responsive.css */
+
+/* ============================================
+   BREAKPOINTS
+   ============================================
+   xs: 0-480px (Mobile phones)
+   sm: 481-768px (Tablets portrait)
+   md: 769-1024px (Tablets landscape / small laptops)
+   lg: 1025-1280px (Desktops)
+   xl: 1281px+ (Large desktops)
+   ============================================ */
+
+/* ============================================
+   MOBILE FIRST - Base Styles
+   ============================================ */
+
+/* Container responsive padding */
+.container,
+.main-content,
+.dashboard-container {
+  width: 100%;
+  padding: 1rem;
+}
+
+/* Typography responsive */
+h1 {
+  font-size: 1.75rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+p, span, label {
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   SMALL MOBILE (xs) - up to 480px
+   ============================================ */
+@media (max-width: 480px) {
+  /* Layout */
+  .grid,
+  .features-grid,
+  .charts-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 1.5rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+  }
+  
+  h3 {
+    font-size: 1.125rem;
+  }
+  
+  /* Form elements */
+  input, textarea, select, button {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+  }
+  
+  /* Cards */
+  .card,
+  .sentiment-form-container,
+  .sentiment-result-container,
+  .history-container {
+    padding: 1rem !important;
+  }
+  
+  /* Buttons */
+  .btn {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.875rem !important;
+  }
+  
+  /* Tables */
+  .history-table th,
+  .history-table td {
+    padding: 0.5rem !important;
+    font-size: 0.75rem !important;
+  }
+  
+  /* Dashboard cards */
+  .dashboard-cards {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Charts */
+  .chart-card {
+    padding: 1rem !important;
+  }
+  
+  /* Hero section */
+  .hero-section {
+    padding: 1.5rem !important;
+  }
+  
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+  
+  .hero-section p {
+    font-size: 1rem;
+  }
+  
+  /* Loading states */
+  .loader p {
+    font-size: 0.875rem;
+  }
+  
+  /* Modal/dialog */
+  .modal-content {
+    width: 95% !important;
+    margin: 1rem !important;
+  }
+}
+
+/* ============================================
+   MEDIUM MOBILE TO TABLET (sm) - 481px to 768px
+   ============================================ */
+@media (min-width: 481px) and (max-width: 768px) {
+  /* Layout */
+  .grid,
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .charts-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 1.75rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  /* Cards */
+  .card,
+  .sentiment-form-container,
+  .sentiment-result-container {
+    padding: 1.5rem;
+  }
+  
+  /* Dashboard */
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Form */
+  .form-actions {
+    flex-direction: row;
+  }
+  
+  /* Tables */
+  .table-responsive {
+    overflow-x: auto;
+  }
+  
+  .history-table {
+    min-width: 600px;
+  }
+}
+
+/* ============================================
+   TABLET TO DESKTOP (md) - 769px to 1024px
+   ============================================ */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Layout */
+  .content-section {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .charts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Dashboard cards */
+  .dashboard-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-section {
+    padding: 2rem;
+  }
+}
+
+/* ============================================
+   DESKTOP (lg) - 1025px to 1280px
+   ============================================ */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  /* Container max width */
+  .container,
+  .main-content,
+  .dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 2.25rem;
+  }
+  
+  /* Charts grid */
+  .charts-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .chart-card.full-width {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ============================================
+   LARGE DESKTOP (xl) - 1281px and above
+   ============================================ */
+@media (min-width: 1281px) {
+  /* Container max width */
+  .container,
+  .main-content,
+  .dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  /* Grid gaps */
+  .features-grid,
+  .charts-grid {
+    gap: 2rem;
+  }
+}
+
+/* ============================================
+   RESPONSIVE UTILITY CLASSES
+   ============================================ */
+
+/* Hide on specific screens */
+.hide-on-mobile {
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+.hide-on-desktop {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hide-on-desktop {
+    display: inline-block;
+  }
+}
+
+/* Text alignment */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .text-center-mobile {
+    text-align: center !important;
+  }
+}
+
+/* Spacing utilities */
+.m-0 { margin: 0; }
+.m-1 { margin: 0.25rem; }
+.m-2 { margin: 0.5rem; }
+.m-3 { margin: 1rem; }
+.m-4 { margin: 1.5rem; }
+.m-5 { margin: 2rem; }
+
+.p-0 { padding: 0; }
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 1rem; }
+.p-4 { padding: 1.5rem; }
+.p-5 { padding: 2rem; }
+
+@media (max-width: 768px) {
+  .p-5 { padding: 1rem; }
+  .m-5 { margin: 1rem; }
+}
+
+/* Flex utilities */
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 1rem; }
+.gap-4 { gap: 1.5rem; }
+
+@media (max-width: 768px) {
+  .flex-column-mobile {
+    flex-direction: column !important;
+  }
+  
+  .gap-4 {
+    gap: 1rem;
+  }
+}
+
+/* Width utilities */
+.w-100 {
+  width: 100%;
+}
+
+.w-50 {
+  width: 50%;
+}
+
+.w-25 {
+  width: 25%;
+}
+
+@media (max-width: 768px) {
+  .w-50-mobile {
+    width: 100% !important;
+  }
+}
+
+/* ============================================
+   RESPONSIVE COMPONENT STYLES
+   ============================================ */
+
+/* Navbar responsive */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 0.75rem 1rem;
+  }
+  
+  .navbar-logo span {
+    display: none;
+  }
+  
+  .navbar-logo .logo-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Forms responsive */
+@media (max-width: 768px) {
+  .form-group textarea {
+    font-size: 16px;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .form-actions button {
+    width: 100%;
+  }
+}
+
+/* Tables responsive */
+@media (max-width: 768px) {
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .history-table {
+    min-width: 500px;
+  }
+  
+  .text-cell {
+    max-width: 150px;
+  }
+}
+
+/* Cards responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: 1rem;
+  }
+  
+  .card-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .card-value {
+    font-size: 1.5rem;
+  }
+}
+
+/* Charts responsive */
+@media (max-width: 768px) {
+  .recharts-wrapper {
+    font-size: 12px;
+  }
+  
+  .chart-card {
+    padding: 1rem;
+  }
+  
+  .chart-card h3 {
+    font-size: 1rem;
+  }
+}
+
+/* Sentiment result responsive */
+@media (max-width: 768px) {
+  .sentiment-badge {
+    padding: 0.5rem 1rem;
+  }
+  
+  .sentiment-emoji {
+    font-size: 1.25rem;
+  }
+  
+  .sentiment-label {
+    font-size: 1rem;
+  }
+  
+  .probability-item {
+    gap: 0.5rem;
+  }
+  
+  .prob-label {
+    width: 60px;
+    font-size: 0.75rem;
+  }
+}
+
+/* Dashboard filters responsive */
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .date-filter {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .date-filter button {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* Footer responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 1rem;
+  }
+  
+  .footer p {
+    font-size: 0.75rem;
+  }
+}
+
+/* ============================================
+   RESPONSIVE ANIMATIONS
+   ============================================ */
+
+/* Optimize animations for mobile */
+@media (max-width: 768px) {
+  * {
+    animation-duration: 0.3s !important;
+    transition-duration: 0.3s !important;
+  }
+  
+  /* Reduce motion if preferred */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+  .navbar,
+  .footer,
+  .form-actions,
+  .date-filter,
+  .delete-btn {
+    display: none !important;
+  }
+  
+  body {
+    background: white;
+  }
+  
+  .card,
+  .chart-card,
+  .sentiment-result-container {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+  
+  .recharts-wrapper {
+    max-width: 100%;
+  }
+}
+
+/* ============================================
+   RESPONSIVE LOADING STATES
+   ============================================ */
+@media (max-width: 768px) {
+  .loader-spinner {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  
+  .loader p {
+    font-size: 0.875rem;
+  }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (if needed)
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  /* You can add dark mode styles here if needed */
+  /* This is optional and can be extended later */
+}
+
+/* ============================================
+   ORIENTATION SPECIFIC
+   ============================================ */
+@media (orientation: landscape) and (max-height: 600px) {
+  .hero-section {
+    padding: 1rem;
+  }
+  
+  .hero-section h1 {
+    font-size: 1.25rem;
+  }
+  
+  .sentiment-form-container {
+    padding: 1rem;
+  }
+  
+  .form-group textarea {
+    min-height: 100px;
+  }
+}
+
+/* ============================================
+   TOUCH DEVICE OPTIMIZATIONS
+   ============================================ */
+@media (hover: none) and (pointer: coarse) {
+  /* Larger tap targets */
+  button,
+  .nav-link,
+  .delete-btn,
+  .keyword-tag {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Remove hover effects */
+  .card:hover,
+  .feature-card:hover,
+  .btn:hover {
+    transform: none;
+  }
+  
+  /* Smooth scrolling */
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* ============================================
+   RESPONSIVE TYPOGRAPHY ADJUSTMENTS
+   ============================================ */
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 769px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* ============================================
+   UTILITY FOR RESPONSIVE IMAGES
+   ============================================ */
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================
+   RESPONSIVE CHART CONTAINERS
+   ============================================ */
+.recharts-responsive-container {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 250px;
+}
+
+@media (max-width: 768px) {
+  .recharts-responsive-container {
+    min-height: 200px;
+  }
+}
+
+/* ============================================
+   RESPONSIVE GRID SYSTEM
+   ============================================ */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -0.5rem;
+}
+
+.col {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .col {
+    flex: 0 0 100%;
+  }
+  
+  .col-sm-6 {
+    flex: 0 0 50%;
+  }
+}
+
+@media (min-width: 769px) {
+  .col-md-4 {
+    flex: 0 0 33.333%;
+  }
+  
+  .col-md-6 {
+    flex: 0 0 50%;
+  }
+  
+  .col-md-8 {
+    flex: 0 0 66.666%;
+  }
+  
+  .col-md-12 {
+    flex: 0 0 100%;
+  }
+}

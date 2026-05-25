@@ -1,0 +1,21 @@
+.history-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.history-page h1 {
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.history-page > p {
+  color: #718096;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .history-page {
+    padding: 1rem;
+  }
+}

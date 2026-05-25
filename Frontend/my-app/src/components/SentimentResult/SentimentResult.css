@@ -1,0 +1,85 @@
+.sentiment-result-container {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.sentiment-result-container h3 {
+  margin: 0 0 1.5rem 0;
+  color: #2d3748;
+}
+
+.result-card {
+  border-left: 4px solid;
+  padding: 1.5rem;
+  background: #f7fafc;
+  border-radius: 12px;
+}
+
+.sentiment-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.sentiment-emoji {
+  font-size: 1.5rem;
+}
+
+.sentiment-label {
+  font-size: 1.25rem;
+}
+
+.probabilities-section {
+  margin-top: 1.5rem;
+}
+
+.probabilities-section h4 {
+  margin: 0 0 1rem 0;
+  color: #4a5568;
+  font-size: 1rem;
+}
+
+.probability-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.probability-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.prob-label {
+  width: 70px;
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.prob-bar-container {
+  flex: 1;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.prob-bar {
+  height: 100%;
+  transition: width 0.5s ease;
+}
+
+.prob-value {
+  width: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2d3748;
+}
